@@ -10,31 +10,26 @@
 <main>
 <h1>tmec-clips</h1>
 
-<p><strong>tmec-clips</strong> is a private tool that TMEC-SL runs on its own
-computer. It cuts short clips from TMEC-SL's own live streams and uploads them
+<p><strong>tmec-clips</strong> is a private tool that TMEC-SL runs. It cuts short clips from TMEC-SL's own live streams and uploads them
 to the TMEC-SL YouTube channel (<a href="https://www.youtube.com/@TMEC-clips">@TMEC-clips</a>).</p>
 
 <h2>What the app does</h2>
 <ul>
   <li>It reads a stream of the TMEC-SL channel and picks the moments that make a
   good short clip.</li>
-  <li>It cuts and renders each clip on the same computer.</li>
-  <li>It uploads the clip to the TMEC-SL channel with the YouTube Data API
-  <code>videos.insert</code> method. The upload carries a title, a description,
-  tags and the privacy status of the video.</li>
-  <li>It uploads at most 100 videos in a Pacific Time day, the limit of the
-  channel.</li>
+  <li>It cuts and renders each clip.</li>
+  <li>It uploads the clip to the TMEC-SL channel with the YouTube Data API.
+  The upload carries a title, a description, tags and the privacy status of the video.</li>
 </ul>
 
 <h2>Who can use it</h2>
 <p>The app is not a public service. Nobody can sign up, and there is no user
-account. Only the owner of the TMEC-SL channel authorizes the app, once, on the
-computer that runs it. The app is not offered to other channels and does not
+account. Only the owner of the TMEC-SL channel authorizes the app, once. The app is not offered to other channels and does not
 work for them.</p>
 
 <h2>What it stores</h2>
-<p>The app keeps the OAuth token of that one authorization in a file on that
-computer. It collects no data from viewers. The
+<p>The app keeps the OAuth token of that one authorization in a local file on the
+operator's computer. It collects no data from viewers. The
 <a href="privacy/">privacy policy</a> gives the details.</p>
 
 <h2>Contact</h2>
@@ -47,7 +42,7 @@ Support address: <a href="mailto:tmec.technologies@gmail.com">tmec.technologies@
 <a href="terms/">Terms of service</a> &middot;
 <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a> &middot;
 <a href="https://policies.google.com/privacy">Google Privacy Policy</a></p>
-<p>Last updated: 2026-12-07</p>
+<p>Last updated: 2026-12-10</p>
 </footer>
 </main>
 </body>

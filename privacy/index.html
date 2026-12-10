@@ -9,11 +9,10 @@
 <body>
 <main>
 <h1>Privacy policy of tmec-clips</h1>
-<p>Last updated: 2026-12-07</p>
+<p>Last updated: 2026-12-10</p>
 
 <h2>1. Who runs the app and how to contact them</h2>
-<p>tmec-clips is a tool of TMEC-SL. It runs on the computer of the owner of the
-TMEC-SL YouTube channel and uploads to that channel only.</p>
+<p>tmec-clips is a tool of TMEC-SL. It uploads to the TMEC-SL YouTube channel only.</p>
 <p>Contact for this policy and for data requests:
 <a href="mailto:tmec.technologies@gmail.com">tmec.technologies@gmail.com</a>.</p>
 
@@ -33,13 +32,12 @@ it with their own Google Account. The app requests two OAuth scopes:
 upload videos to the authorizing channel.</p>
 <p>The app accesses and stores:</p>
 <ul>
-  <li><strong>The OAuth token</strong> of the authorization, in the file
-  <code>~/.config/shorts/youtube_token.json</code> on the computer that runs the
-  app. The token is refreshed when it expires and the file is rewritten.</li>
+  <li><strong>The OAuth token</strong> of the authorization, in a local file on
+  the operator's computer. The token is refreshed when it expires and the file is
+  rewritten.</li>
   <li><strong>The video data that it uploads</strong>: the video file, its
   title, description, tags, privacy status and the made-for-kids declaration.
-  The app keeps a local record of each upload (video identifier, status, date
-  and error) in a database on the same computer.</li>
+  The app keeps a local record of its uploads.</li>
 </ul>
 <p>The app does not use the YouTube API to read the data of other channels, and
 it stores no data about viewers.</p>
@@ -49,8 +47,7 @@ it stores no data about viewers.</p>
 channel. It sends the video and its metadata to the YouTube Data API for that
 purpose, and to no other service.</p>
 <p>The app does not sell the data, does not use it for advertising, and does
-not give it to third parties. It has no server: the token and the records stay
-on the operator's computer.</p>
+not give it to third parties. It has no server.</p>
 
 <h2>6. Cookies and storage on your device</h2>
 <p>The app sets no cookies and uses no analytics. The only stored item is the
@@ -67,16 +64,13 @@ Privacy Statement</a>. This website sets no cookie of its own.</p>
 The app then cannot refresh its token and stops uploading.</p>
 
 <h2>8. How to delete the stored data</h2>
-<p>To delete the stored data, revoke the access (section 7) and delete the file
-<code>~/.config/shorts/youtube_token.json</code>, or send a request to
+<p>To delete the stored data, revoke the access (section 7) or send a request to
 <a href="mailto:tmec.technologies@gmail.com">tmec.technologies@gmail.com</a>.</p>
 <p>TMEC-SL deletes the requested data within 7 calendar days. After a
 revocation, the app's token is deleted within the same 7 days.</p>
 
 <h2>9. Security</h2>
-<p>The app sends data to the YouTube Data API over TLS. The token file stays on
-the operator's computer, outside the source repository and outside any public
-location. The app has no server and no database in the cloud.</p>
+<p>The app sends data to the YouTube Data API over TLS.</p>
 
 <h2>10. Changes to this policy</h2>
 <p>TMEC-SL tells the user before it uses the data for a new purpose, and
